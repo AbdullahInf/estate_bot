@@ -27,7 +27,7 @@ gem "connection_pool", "~> 2.4"
 gem "ruby-openai", "~> 7.0"
 
 # HTTP client for WhatsApp API calls
-gem "faraday", "~> 2.0"
+gem "faraday", "~> 2.14"
 
 # Google OAuth2 — broker sign-in + Gmail/Drive token acquisition
 gem "omniauth-google-oauth2", "~> 1.1"
